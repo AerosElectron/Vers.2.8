@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aeros Player – Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0f1013;
+    --panel: #17181c;
+    --text: #e9e9ee;
+    --muted: #a1a1ab;
+    --accent: #ff1493;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 64px;
+  }
+  h1 { font-size: 1.9rem; margin-bottom: 4px; }
+  .updated { color: var(--muted); margin-bottom: 32px; font-size: 0.9rem; }
+  h2 {
+    margin-top: 36px;
+    font-size: 1.15rem;
+    border-bottom: 1px solid rgba(255,20,147,0.25);
+    padding-bottom: 6px;
+  }
+  a { color: #ff69b4; }
+  .back { display: inline-block; margin-bottom: 24px; color: var(--muted); text-decoration: none; }
+  code { background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">&larr; Back to Aeros Player</a>
+  <h1>Privacy Policy for Aeros Player</h1>
+  <p class="updated">Last updated: December 16, 2026</p>
+
+  <p>Aeros Player ("the app", "we", "our") is a free, open-source Windows desktop
+  application developed by Jonas Schumacher under the AerosElectron GitHub
+  organization. This page explains what data Aeros Player accesses, how it is
+  used, where it is stored, and who it is shared with — specifically regarding
+  the optional "Sign in with Google" feature used for YouTube Music playback.</p>
+
+  <h2>1. What this policy covers</h2>
+  <p>This policy covers the Google user data Aeros Player accesses when a user
+  chooses to sign in with their Google Account to use the "YouTube Music"
+  feature (Option 1 in the app's Settings window). Signing in with Google is
+  <strong>entirely optional</strong> — Aeros Player also works fully offline with a
+  local MP3 playlist (Option 2) without any Google sign-in at all.</p>
+
+  <h2>2. What Google data we access and why</h2>
+  <p>When a user signs in with Google, Aeros Player requests the following OAuth
+  scope:</p>
+  <ul><li><code>https://www.googleapis.com/auth/youtube</code></li></ul>
+  <p>This scope is used <strong>only</strong> to:</p>
+  <ul>
+    <li>Read the list of the signed-in user's YouTube playlists, so they can be shown inside the app.</li>
+    <li>Read the videos contained in a playlist the user selects, so their titles can be shown and the videos can be opened for playback.</li>
+    <li>Open the selected video in the user's default browser / a dedicated Microsoft Edge window for playback, and read basic play/pause/ended state from that window so the app's mini player controls (Previous/Play-Pause/Next) stay in sync with it.</li>
+  </ul>
+  <p>Aeros Player does <strong>not</strong> create, edit, delete, or otherwise modify any
+  playlist, video, comment, subscription, or any other content on the signed-in
+  user's YouTube or Google account. All access is read-only in practice, even
+  though the requested scope technically also permits write access.</p>
+  <p>Aeros Player does not request or access the user's name, profile photo,
+  email address, contacts, location, or any other Google data beyond what is
+  listed above.</p>
+
+  <h2>3. Where your data is stored</h2>
+  <ul>
+    <li>Your Google sign-in tokens (access token and refresh token) are stored <strong>only locally on your own computer</strong>, encrypted on disk using the Windows Data Protection API (DPAPI), tied to your own Windows user account.</li>
+    <li>Aeros Player communicates <strong>directly</strong> between your computer and Google's own servers (<code>accounts.google.com</code>, <code>www.googleapis.com</code>) to sign in and fetch playlist data. Aeros Player has no backend server of its own, and your Google account data is never sent to, processed by, or stored on any server operated by the developer or any third party.</li>
+    <li>Playlist/video titles retrieved from the YouTube Data API are kept only in the app's memory while it is running, to display them in the Settings window; they are not written to disk beyond what Windows itself may cache as part of normal browser/OS operation.</li>
+  </ul>
+
+  <h2>4. Data sharing</h2>
+  <p>We do not sell, rent, or share any Google user data with any third party.
+  No data obtained via the YouTube Data API is used for advertising purposes.</p>
+
+  <h2>5. How to revoke access</h2>
+  <p>You can disconnect Aeros Player from your Google Account at any time:</p>
+  <ul>
+    <li>Inside Aeros Player: click the "Sign in with Google account" button again (it shows "✓ Signed in with Google account" once signed in) to sign out, which deletes the locally stored tokens.</li>
+    <li>Directly with Google: visit <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and remove "Aeros Player" from the list of apps with account access.</li>
+  </ul>
+
+  <h2>6. Data retention</h2>
+  <p>Tokens are kept locally only until you sign out in the app, uninstall Aeros
+  Player, or revoke access via your Google Account settings as described
+  above. Aeros Player does not retain any Google user data after any of these
+  events.</p>
+
+  <h2>7. Children's privacy</h2>
+  <p>Aeros Player is a general-purpose media player and does not knowingly
+  collect data from children. The Google sign-in feature requires a Google
+  Account, which itself is subject to Google's own age requirements.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If this policy changes, the "Last updated" date above will be revised. Any
+  material change affecting how Google user data is used will be reflected
+  here before it takes effect.</p>
+
+  <h2>9. Contact</h2>
+  <p><strong>Jonas Schumacher</strong><br/>
+  Email: <a href="mailto:jonas.js.schumacher@gmail.com">jonas.js.schumacher@gmail.com</a><br/>
+  Project: <a href="https://github.com/AerosElectron">AerosElectron on GitHub</a></p>
+
+  <h2>10. Open source</h2>
+  <p>Aeros Player's source code is publicly available under the AerosElectron
+  GitHub organization, so the exact handling of your data described above can
+  be independently verified by reading the code itself.</p>
+</main>
+</body>
+</html>
